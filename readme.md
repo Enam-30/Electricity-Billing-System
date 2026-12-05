@@ -27,28 +27,28 @@ This project is developed using Java Swing and MySQL.
 ## 📸 Project Screenshots
 
 ### 1. Login Page
-![Login Page](screenshots/ebs_login_page.png)
+![Login Page](screenshots/ebs_login_page.jpg)
 
 ### 2. Signup Page
-![Signup Page](screenshots/ebs_signup_page.png)
+![Signup Page](screenshots/ebs_signup_page.jpg)
 
 ### 3. Meter Information
-![Meter Information](screenshots/ebs_MeterInfo_page.png)
+![Meter Information](screenshots/ebs_MeterInfo_page.jpg)
 
 ### 4. New Customer
-![New Customer](screenshots/ebs_newCustomer_page.png)
+![New Customer](screenshots/ebs_newCustomer_page.jpg)
 
 ### 5. Update Information
-![Update Information](screenshots/ebs_updateInfo_page.png)
+![Update Information](screenshots/ebs_updateInfo_page.jpg)
 
 ### 6. Calculate Bill
-![Calculate Bill](screenshots/ebs_BillCalculate_page.png)
+![Calculate Bill](screenshots/ebs_BillCalculate_page.jpg)
 
 ### 7. Generate Bill
-![Generate Bill](screenshots/ebs_BillGenerate_page.png)
+![Generate Bill](screenshots/ebs_BillGenerate_page.jpg)
 
 ### 8. Pay Bill
-![Pay Bill](screenshots/ebs_BillPay_page.png)
+![Pay Bill](screenshots/ebs_BillPay_page.jpg)
 
 ## 🗄️ Database Setup
 
